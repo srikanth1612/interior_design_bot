@@ -1,0 +1,196 @@
+{
+  "themes": [
+    {
+      "item": "Wardrobe",
+      "design_variations": [
+        "Fluted Panel Design",
+        "Modern Minimal Concept",
+        "Handleless Seamless Finish",
+        "Warm Neutral Interior",
+        "Soft Beige Theme",
+        "Contemporary Luxury Styling",
+        "Matte Panel Finish",
+        "Symmetrical Panel Layout"
+      ],
+      "lighting_options": [
+        "Warm Ambient Glow",
+        "Soft Natural Daylight",
+        "Subtle LED Strip Accent",
+        "Golden Evening Mood"
+      ],
+      "scenes": [
+        "full floor-to-ceiling wardrobe elevation",
+        "vertical fluted panel detailing",
+        "hidden handle seamless door design",
+        "interior shelf with integrated lighting",
+        "mirror panel integration",
+        "drawer alignment and precision detailing",
+        "corner joinery craftsmanship",
+        "panel symmetry perspective shot",
+        "soft light reflection on matte surface",
+        "minimal modern styling composition",
+        "sliding door mechanism detail",
+        "architectural shadow depth across panels"
+      ]
+    },
+    {
+      "item": "Bedroom With Wardrobe",
+      "design_variations": [
+        "Contemporary Luxury Bedroom",
+        "Japandi Inspired Interior",
+        "Soft Neutral Palette",
+        "Minimal Modern Layout",
+        "Textured Panel Accent",
+        "Warm Beige Styling",
+        "Elegant Symmetry Concept"
+      ],
+      "lighting_options": [
+        "Soft Bedside Lighting",
+        "Warm Evening Glow",
+        "Natural Morning Light",
+        "Ambient Cove Lighting"
+      ],
+      "scenes": [
+        "bed with fluted headboard feature wall",
+        "floor-to-ceiling wardrobe backdrop",
+        "minimal side table styling",
+        "panel texture detailing behind bed",
+        "ambient cove lighting effect",
+        "soft curtain and fabric layering",
+        "modern wardrobe door alignment",
+        "subtle LED strip behind panels",
+        "architectural symmetry composition",
+        "textured wall and wardrobe contrast",
+        "premium bedding aesthetic detail",
+        "shadow and depth perspective view"
+      ]
+    },
+    {
+      "item": "TV Unit",
+      "design_variations": [
+        "Floating Console Concept",
+        "Fluted Panel Backdrop",
+        "Minimal Matte Finish",
+        "Luxury Marble Accent",
+        "Warm Neutral Styling",
+        "Modern Statement Wall",
+        "Soft Backlit Feature Wall"
+      ],
+      "lighting_options": [
+        "Backlit LED Accent",
+        "Soft Ambient Lighting",
+        "Golden Hour Mood",
+        "Warm Cove Lighting"
+      ],
+      "scenes": [
+        "full feature TV wall composition",
+        "floating console close-up",
+        "fluted vertical panel detailing",
+        "marble and panel contrast",
+        "LED backlighting glow detail",
+        "minimal decor styling composition",
+        "panel shadow and light contrast",
+        "drawer alignment and finishing detail",
+        "architectural perspective framing",
+        "console floating illusion angle",
+        "textured backdrop depth shot",
+        "subtle lighting gradient across wall"
+      ]
+    },
+    {
+      "item": "Kitchen",
+      "design_variations": [
+        "Modern Modular Layout",
+        "Minimal Matte Finish",
+        "Warm Neutral Kitchen",
+        "Handleless Cabinet Design",
+        "Luxury Contemporary Styling",
+        "Soft Beige Interior",
+        "Elegant Symmetrical Layout"
+      ],
+      "lighting_options": [
+        "Under Cabinet Lighting",
+        "Soft Natural Daylight",
+        "Warm Ceiling Lighting",
+        "Subtle LED Accent"
+      ],
+      "scenes": [
+        "full modular kitchen elevation",
+        "cabinet door alignment detail",
+        "handleless seamless finish",
+        "under cabinet LED glow",
+        "island counter perspective shot",
+        "upper cabinet matte finish close-up",
+        "drawer mechanism detailing",
+        "corner cabinet precision design",
+        "symmetry across kitchen panels",
+        "countertop texture contrast",
+        "soft reflection on matte surface",
+        "architectural depth perspective view"
+      ]
+    },
+    {
+      "item": "Crockery Unit",
+      "design_variations": [
+        "Glass Display Concept",
+        "Minimal Modern Showcase",
+        "Warm Backlit Shelving",
+        "Floating Display Unit",
+        "Luxury Statement Storage",
+        "Contemporary Styling",
+        "Soft Neutral Accent"
+      ],
+      "lighting_options": [
+        "Warm Shelf Lighting",
+        "Soft Spot Accent",
+        "Ambient Interior Glow",
+        "Subtle LED Highlight"
+      ],
+      "scenes": [
+        "full crockery display composition",
+        "glass shelf LED illumination",
+        "floating unit perspective",
+        "minimal decor styling shot",
+        "light reflection on glass surfaces",
+        "panel alignment and finishing detail",
+        "display symmetry composition",
+        "architectural shadow depth",
+        "textured backdrop contrast",
+        "warm glow across shelving",
+        "corner joint precision detail",
+        "luxury styling arrangement focus"
+      ]
+    },
+    {
+      "item": "False Ceiling Lights",
+      "design_variations": [
+        "Modern Cove Lighting",
+        "Geometric Ceiling Pattern",
+        "Minimal Linear LED Design",
+        "Warm Ambient Ceiling Glow",
+        "Contemporary Layered Ceiling",
+        "Soft Diffused Lighting Concept"
+      ],
+      "lighting_options": [
+        "Warm Recessed Lights",
+        "Golden Evening Ambience",
+        "Soft Diffused Lighting",
+        "LED Strip Highlight"
+      ],
+      "scenes": [
+        "full false ceiling architectural layout",
+        "linear LED strip integration detail",
+        "geometric ceiling framing perspective",
+        "recessed light placement symmetry",
+        "light diffusion across ceiling surface",
+        "panel spacing precision detail",
+        "shadow depth from layered ceiling",
+        "modern minimalist ceiling angle",
+        "ambient glow reflection detail",
+        "evening mood ceiling illumination",
+        "architectural contrast lighting shot",
+        "premium finish and edge alignment"
+      ]
+    }
+  ]
+}

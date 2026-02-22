@@ -1,0 +1,6 @@
+openai
+requests
+moviepy
+python-dotenv
+requests
+pillow
